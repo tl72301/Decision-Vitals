@@ -127,7 +127,7 @@ function EmptyState({ onLoadSamples }) {
               key={step.n}
               className="grid gap-1 py-4 sm:grid-cols-[7rem_1fr] sm:gap-6"
             >
-              <span className="font-mono text-xs text-brass">{step.n}</span>
+              <span className="text-sm font-semibold text-brass">{Number(step.n)}</span>
               <div>
                 <h3 className="text-sm font-medium text-fg-1">{step.title}</h3>
                 <p className="mt-1 max-w-xl text-sm leading-relaxed text-fg-2">

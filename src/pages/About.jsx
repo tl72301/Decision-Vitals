@@ -45,12 +45,12 @@ function Pipeline() {
         <div key={group.phase} className="rounded-md border border-line bg-ink-800 p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <span className="text-xs font-semibold text-fg-1">{group.phase}</span>
-            <span className="font-mono text-xs text-fg-3">{group.note}</span>
+            <span className="text-xs text-fg-3">{group.note}</span>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             {group.agents.map((agent, i) => (
               <span key={agent} className="flex items-center gap-2">
-                <span className="rounded-[3px] border border-line px-2 py-0.5 font-mono text-xs text-fg-2">
+                <span className="rounded-[3px] border border-line px-2 py-0.5 text-xs text-fg-2">
                   {agent}
                 </span>
                 {i < group.agents.length - 1 && (

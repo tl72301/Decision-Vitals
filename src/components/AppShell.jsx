@@ -70,7 +70,7 @@ export default function AppShell({ children }) {
         </div>
       </header>
       {isDemo() && (
-        <p className="border-b border-line bg-ink-900 px-4 py-1.5 text-center font-mono text-xs text-fg-3">
+        <p className="border-b border-line bg-ink-900 px-4 py-1.5 text-center text-xs text-fg-3">
           Demo · replaying recorded reviews
         </p>
       )}
